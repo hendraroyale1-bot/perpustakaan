@@ -1,0 +1,13 @@
+{
+    "name": "hendraroyale1-bot/perpustakaan",
+    "description": "Tugas PBO Pertemuan 7 - Trait, Namespace, dan PSR-4 Autoload",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    }
+}
